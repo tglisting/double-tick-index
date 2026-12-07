@@ -1,0 +1,9 @@
+main:
+  - title: "Channels"
+    url: /channels/
+  - title: "Groups"
+    url: /groups/
+  - title: "Bots & Mini Apps"
+    url: /bots/
+  - title: "Add a listing"
+    url: /add/
