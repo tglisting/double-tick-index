@@ -8,8 +8,6 @@ tg: {"slug":"botfather","type":"bot","mini_app":false,"name":"BotFather","userna
 ---
 {% raw %}BotFather provides the tools necessary to register new bots and obtain unique access tokens. Users can manage various profile elements through the chat, including the bot name, command lists, profile pictures, and Mini App configurations.{% endraw %}
 
-| | |
-|---|---|
 | **Type** | Bot |
 | **Topic** | Technology |
 | **Username** | @BotFather |
