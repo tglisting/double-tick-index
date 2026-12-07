@@ -1,0 +1,29 @@
+name: Suggest a listing
+description: Suggest a Telegram channel, group or bot for Double Tick Index
+title: "[listing] "
+labels: ["listing-suggestion"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name, placeholder: "My Channel" }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: Telegram link, placeholder: "https://t.me/..." }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes: { label: Type, options: ["Channel", "Group", "Bot or Mini App"] }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Topic
+      options: ["News", "Technology", "Education", "Entertainment", "Music", "Movies & TV", "Gaming", "Sports", "Business", "Finance", "Crypto", "Lifestyle", "Health", "Travel", "Art & Design", "Other"]
+  - type: textarea
+    id: description
+    attributes: { label: Description, description: "What is it about? Who is it for?" }
+    validations: { required: true }
+  - type: input
+    id: hashtags
+    attributes: { label: Hashtags, placeholder: "news, tech" }
