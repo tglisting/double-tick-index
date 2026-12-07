@@ -1,0 +1,60 @@
+# Double Tick Index — Jekyll + tema Minimal Mistakes (remote_theme; o GitHub Pages faz o build)
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "mint"
+
+locale: "en-US"
+title: "Double Tick Index"
+title_separator: "·"
+subtitle: "Telegram channels, groups and bots, checked twice"
+name: "Double Tick Index"
+description: "An independent, hand-checked directory of Telegram channels, groups and bots. Newest listings first."
+url: "https://tglisting.github.io" # https://<usuario>.github.io
+baseurl: "/double-tick-index" # vazio se o repositório se chamar <usuario>.github.io
+repository: "tglisting/double-tick-index" # usado pelo link "Add a listing" (issue form)
+search: true
+words_per_minute: 200
+
+# Sem comentários: decisão do projeto (diretório) — o tema permite, mas fica desligado.
+comments:
+  provider: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /:slug/
+paginate: 20
+paginate_path: /page:num/
+timezone: UTC
+include: ["_pages"]
+exclude: ["README.md"]
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-include-cache
+
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+footer:
+  links: []
+
+defaults:
+  - scope: { path: "", type: posts }
+    values:
+      layout: single
+      author_profile: false
+      read_time: false
+      share: true
+      related: true
+      show_date: true
+  - scope: { path: "_pages", type: pages }
+    values:
+      layout: single
+      author_profile: false
