@@ -1,12 +1,13 @@
 ---
 title: "BotFather"
-date: 2026-12-06T09:10:00Z
+date: 2026-12-06T11:05:36.000Z
 categories: ["Bots & Mini Apps"]
-tags: ["bots","technology","developertools"]
-excerpt: "BotFather provides the tools necessary to register new bots and obtain unique access tokens. Users can manage various profile elements through the chat, including the bot name, …"
-tg: {"slug":"botfather","type":"bot","mini_app":false,"name":"BotFather","username":"BotFather","link":"https://t.me/BotFather","description":"BotFather provides the tools necessary to register new bots and obtain unique access tokens. Users can manage various profile elements through the chat, including the bot name, command lists, profile pictures, and Mini App configurations.","photo_url":"","category":"technology","hashtags":["bots","technology","developertools"],"created_at":"2026-12-06T09:10:00Z","updated_at":"2026-12-06T21:10:26.161Z"}
+tags: ["botmanagement","technology","official"]
+excerpt: "BotFather enables the creation of new bot accounts. Users can also utilize it to manage their current bot settings."
+header: {"teaser":"https://dtg-orchestrator.tgworld.workers.dev/img/botfather-d3e48e891dce5987.jpg"}
+tg: {"slug":"botfather","type":"bot","mini_app":false,"name":"BotFather","username":"BotFather","link":"https://t.me/BotFather","description":"BotFather enables the creation of new bot accounts. Users can also utilize it to manage their current bot settings.","photo_url":"https://dtg-orchestrator.tgworld.workers.dev/img/botfather-d3e48e891dce5987.jpg","category":"technology","hashtags":["botmanagement","technology","official"],"created_at":"2026-12-06T11:05:36.000Z"}
 ---
-{% raw %}BotFather provides the tools necessary to register new bots and obtain unique access tokens. Users can manage various profile elements through the chat, including the bot name, command lists, profile pictures, and Mini App configurations.{% endraw %}
+{% raw %}BotFather enables the creation of new bot accounts. Users can also utilize it to manage their current bot settings.{% endraw %}
 
 | **Type** | Bot |
 | **Topic** | Technology |
